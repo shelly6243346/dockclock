@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · DockClock</title>
+  <meta name="description" content="Privacy note for the DockClock demo. Waitlist entries and the sample book stay in this browser.">
+  <meta name="theme-color" content="#0c5e52">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" width="32" height="32" alt="">
+        <span>DockClock</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#problem">Problem</a>
+        <a href="index.html#product">Product</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="btn btn-primary" href="app/index.html">Open demo</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top" class="legal">
+    <article class="legal-wrap">
+      <p class="eyebrow">Placeholder</p>
+      <h1>Privacy</h1>
+      <p class="updated">Last updated December 8, 2026. This is a plain-language note for a static demo, not a policy negotiated for a live service.</p>
+      <p>DockClock, as shipped in this repository, is a set of HTML, CSS, and JavaScript files. The pages do not create an account, do not call an application server, and do not include analytics scripts.</p>
+
+      <h2>What stays in this browser</h2>
+      <p>The waitlist form on the home page stores your name, email address, fleet size, and role in the browser’s localStorage under the key <code>dockclock.waitlist.v1</code>, along with the time you saved it. The demo app stores the fictional sample book, and any changes you make to it, under <code>dockclock.demo.v1</code>. That book includes fictional names and dollar amounts, plus anything you type into the demo, such as a pasted rate confirmation or a dispute note.</p>
+      <p>These files do not send that information to DockClock. There is no DockClock inbox attached to the form.</p>
+
+      <h2>Cookies</h2>
+      <p>The site’s own files do not set cookies. localStorage is not a cookie. It remains until you delete it or the browser removes site data.</p>
+
+      <h2>How to delete it</h2>
+      <p>On the home page, under the waitlist form, use “Delete waitlist entries in this browser.” In the demo, “Reset sample data” restores the original fictional book. You can also clear site data for the origin you opened, which removes both keys. If you opened the files from disk, that storage belongs to the file pages in that browser.</p>
+
+      <h2>Hosting logs</h2>
+      <p>If you open this site from a host such as GitHub Pages, that host receives ordinary connection logs, for example an IP address and the page requested. This demo’s files do not add a tracker on top of that. External links, including the ATRI and US DOT reports cited on the home page, are governed by those sites once you leave.</p>
+
+      <h2>Children</h2>
+      <p>The demo is not directed at children.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this placeholder can be sent to <a href="mailto:desk@example.com">desk@example.com</a>. That address is a documentation contact, not a monitored fleet desk.</p>
+      <p><a href="index.html">Home</a> · <a href="terms.html">Terms</a> · <a href="app/index.html">Demo</a></p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-on-dark" href="index.html">
+          <img src="assets/logo.svg" width="32" height="32" alt="">
+          <span>DockClock</span>
+        </a>
+        <p>Detention and accessorial recovery for small US trucking fleets. These files are a demo.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <a href="app/index.html">Open the demo</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#pricing">Example pricing</a>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-end">© 2026 DockClock demo. Example pricing is not an offer. Sample fleet data in the app is fictional.</p>
+    </div>
+  </footer>
+</body>
+</html>

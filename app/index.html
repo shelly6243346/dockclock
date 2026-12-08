@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DockClock demo</title>
+  <meta name="description" content="DockClock demo desk: live free-time clocks, detention notices, claim packets, and broker scorecards. Sample data is fictional. Nothing is emailed.">
+  <meta name="theme-color" content="#102433">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="app-shell" id="app-shell">
+    <aside class="sidebar">
+      <a class="side-brand" href="#dashboard">
+        <img src="../assets/logo.svg" width="32" height="32" alt="">
+        <span>DockClock</span>
+      </a>
+      <p class="side-kicker">Demo desk</p>
+      <nav class="side-nav" aria-label="Demo">
+        <a class="side-link" href="#dashboard" data-nav="dashboard">Dashboard</a>
+        <a class="side-link" href="#stops" data-nav="stops">Live stops <span class="badge" id="badge-stops" hidden>0</span></a>
+        <a class="side-link" href="#claims" data-nav="claims">Claims <span class="badge" id="badge-claims" hidden>0</span></a>
+        <a class="side-link" href="#scorecards" data-nav="scorecards">Facilities &amp; brokers</a>
+        <a class="side-link" href="#ratecons" data-nav="ratecons">Rate confirmations</a>
+      </nav>
+      <div class="side-foot">
+        <p class="side-fleet">Red Mesa Freight</p>
+        <p class="side-note">Fictional sample carrier · 18 trucks</p>
+        <p class="side-note" id="storage-note">Changes save in this browser.</p>
+        <a href="../index.html">Marketing site</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </aside>
+    <div class="content">
+      <p class="sample-banner" id="sample-banner">Sample data. Red Mesa Freight, its drivers, brokers, facilities, loads, and dollar amounts are fictional. Nothing on this desk sends email.</p>
+      <p class="storage-warning" id="storage-warning" hidden>This browser blocked local storage. You can use the demo, but a refresh restores the original sample book.</p>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="page-kicker">Sample book</p>
+          <h1 id="page-title">Dashboard</h1>
+          <p class="page-sub" id="page-sub">Recovered dollars, unbilled drafts, and what is still open.</p>
+        </div>
+        <div class="top-actions">
+          <p class="desk-clock"><span class="sr-only">Desk time, Central</span> <span data-desk-clock>— —</span></p>
+          <button class="btn btn-ghost" id="reset-data" type="button" data-action="open-reset">Reset sample data</button>
+        </div>
+      </header>
+      <noscript>
+        <p class="alert-bar">JavaScript is off, so the demo book cannot run. You can still read the <a href="../index.html">marketing site</a>.</p>
+      </noscript>
+      <main id="main" tabindex="-1">
+        <p>Loading the sample book…</p>
+      </main>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

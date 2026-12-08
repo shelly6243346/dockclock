@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">DockClock</title>
+  <rect width="32" height="32" rx="8" fill="#0c5e52"/>
+  <rect x="5.5" y="6.5" width="13" height="19" rx="1.4" fill="#f3efe6"/>
+  <path d="M12 6.5v19" stroke="#0c5e52" stroke-width="1.2"/>
+  <path d="M5.5 12.5h13M5.5 18.5h13" stroke="#d7ccbc" stroke-width="1"/>
+  <circle cx="22.5" cy="21.5" r="7.2" fill="#8a4b0f" stroke="#0c5e52" stroke-width="1.4"/>
+  <circle cx="22.5" cy="21.5" r="1.15" fill="#fff"/>
+  <path d="M22.5 21.5V16.6" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M22.5 21.5l3.3 1.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

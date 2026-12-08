@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DockClock — Get paid for the hours your trucks waited</title>
+  <meta name="description" content="DockClock is a detention and accessorial desk for small US trucking fleets. It tracks free time, drafts broker notices and claim packets, and keeps a person on every message.">
+  <meta name="theme-color" content="#0c5e52">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" width="32" height="32" alt="">
+        <span>DockClock</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#problem">Problem</a>
+        <a href="index.html#product">Product</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="btn btn-primary" href="app/index.html">Open demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Detention and accessorial recovery</p>
+          <h1>Get paid for the hours your trucks already waited.</h1>
+          <p class="lede">DockClock is the back-office desk for owner-operators and fleets up to about 50 trucks. It reads the rate confirmation, runs a free-time clock on each stop, and drafts the broker notice and the claim packet while the paperwork is still fresh. A person approves every message.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="app/index.html">Open the live demo</a>
+            <a class="btn btn-ghost" href="#waitlist">Join the waitlist</a>
+          </div>
+          <ul class="trust">
+            <li>Human approval on every outbound draft</li>
+            <li>Notice window checked against the rate con</li>
+            <li>Claim math you can read</li>
+          </ul>
+        </div>
+        <div class="preview" aria-hidden="true">
+          <div class="preview-top">
+            <span>Live stops</span>
+            <span>Illustration</span>
+          </div>
+          <div class="preview-row hot">
+            <div>
+              <b>RM-4488 · Elena Vasquez</b>
+              <span>Riverbend Distribution · detention running</span>
+            </div>
+            <strong>0:20 past free</strong>
+          </div>
+          <div class="preview-row warn">
+            <div>
+              <b>RM-4491 · Marcus Hale</b>
+              <span>Northgate Cold Storage · free time ending</span>
+            </div>
+            <strong>0:18 left</strong>
+          </div>
+          <div class="preview-row">
+            <div>
+              <b>RM-4496 · Priya Shah</b>
+              <span>Harborline Warehouse · inside free time</span>
+            </div>
+            <strong>1:20 left</strong>
+          </div>
+          <p class="preview-note">Illustration of the board. The working demo uses a labeled fictional sample book.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="problem">
+      <div class="container">
+        <p class="eyebrow">The leak</p>
+        <h2>The dock time is real. The file is not.</h2>
+        <p class="lede">The driver texts “still sitting” at 11:40. The rate confirmation is in a broker email from yesterday. The stamped bill of lading is a photo in a group chat. Free time was two hours. The broker wanted notice inside a short window after detention started. Nobody sent it. The claim dies in the same thread.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Proof is scattered</h3>
+            <p>Arrival, check-in, and check-out live in texts, an electronic logging device ping, and a phone photo. The back office rebuilds the timeline from memory.</p>
+          </article>
+          <article class="card">
+            <h3>The notice window closes</h3>
+            <p>Many rate confirmations require the broker to be told when detention starts. Miss that window and the hours are easy to deny, even when the truck sat.</p>
+          </article>
+          <article class="card">
+            <h3>The packet never goes out</h3>
+            <p>Detention, layover, lumper reimbursement, and truck ordered not used (TONU) stay unbilled because nobody assembled the clause, the times, and the amount.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources">
+      <div class="container">
+        <p class="eyebrow">Public reports</p>
+        <h2>Detention is a measured cost.</h2>
+        <p class="lede">These figures are the reports’ own estimates. They are not DockClock results, and this page does not estimate your fleet.</p>
+        <div class="sources">
+          <article class="source">
+            <h3>ATRI, September 2024</h3>
+            <p><a href="https://truckingresearch.org/wp-content/uploads/2024/09/ATRI-Costs-and-Consequences-of-Truck-Driver-Detention-09-2024.pdf" target="_blank" rel="noopener noreferrer">Costs and Consequences of Truck Driver Detention<span class="sr-only"> (opens in a new tab)</span></a> estimates unreimbursed detention cost per driver per year of about $5,104 for truckload and $6,173 for refrigerated carriers. The report finds detention fees cover less than half of detention costs for refrigerated and truckload operations.</p>
+          </article>
+          <article class="source">
+            <h3>US DOT Office of Inspector General</h3>
+            <p>The <a href="https://www.oig.dot.gov/sites/default/files/FMCSA%20Driver%20Detention%20Final%20Report.pdf" target="_blank" rel="noopener noreferrer">Office of Inspector General report on driver detention<span class="sr-only"> (opens in a new tab)</span></a> estimated that detention reduced truckload drivers’ annual earnings by $1.1–1.3 billion and carriers’ net income by $250.6–302.9 million.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="product">
+      <div class="container">
+        <p class="eyebrow">The desk</p>
+        <h2>What the desk actually does.</h2>
+        <p class="lede">Six jobs, in the order a dispatcher and a back-office person already work. The demo’s “read” of a rate confirmation is a rules parser, labeled on the screen, not a hidden model.</p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>1. Rate-con terms, in fields</h3>
+            <p>Free time, hourly rate, notice requirement, cap, layover, lumper, and TONU, pulled from the confirmation text you paste.</p>
+          </article>
+          <article class="card">
+            <h3>2. A clock on every live stop</h3>
+            <p>Check-in starts free time. In the product design that tap can be a driver check-in or an ELD geofence. In the demo, you log it.</p>
+          </article>
+          <article class="card">
+            <h3>3. Detention notice, drafted</h3>
+            <p>When free time is about to run out, DockClock drafts the broker “detention started” note and waits. Nothing sends itself.</p>
+          </article>
+          <article class="card">
+            <h3>4. A claim packet after the stop</h3>
+            <p>Timeline, the rate-con clause, in and out times, and the amount: hours past free time, times the rate, stopped at the cap when there is one.</p>
+          </article>
+          <article class="card">
+            <h3>5. A pipeline with reminders</h3>
+            <p>Drafted, Sent, Acknowledged, then Paid, Disputed, or Short-paid. The desk prompts you when a sent claim sits, or an acknowledgement is not followed by payment.</p>
+          </article>
+          <article class="card">
+            <h3>6. Scorecards</h3>
+            <p>Recovered dollars against what is still unbilled or left on the table. Which facilities hold the truck. Which brokers pay.</p>
+          </article>
+        </div>
+        <figure class="figure-frame">
+          <img src="docs/screenshot.png" width="1440" height="900" alt="DockClock demo showing fictional live stops for Red Mesa Freight, with free-time countdowns and detention notice drafts. A banner states that the data is sample data.">
+          <figcaption>The working demo, opened on the fictional sample book. Times move. Messages stay drafts until a person approves them. <a href="app/index.html#stops">Open this screen</a>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2>From check-in to a claim you can stand behind.</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-no">1</span>
+            <div>
+              <h3>Capture the rate confirmation</h3>
+              <p>Paste the terms. The demo parser fills free time, the hourly rate, the notice window, and any cap. You can read the line it matched before you rely on it.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no">2</span>
+            <div>
+              <h3>Start the clock</h3>
+              <p>Log a check-in. That is the stand-in for a driver tap or an electronic logging device (ELD) geofence. Each live stop shows free time remaining.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no">3</span>
+            <div>
+              <h3>Approve the notice</h3>
+              <p>When free time is nearly gone, DockClock drafts “detention started” for a person to approve, then to mark sent after they actually notify the broker. The demo has no outbox.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no">4</span>
+            <div>
+              <h3>Assemble the packet</h3>
+              <p>At check-out, the claim shows the timeline and the math. Billable time is rounded up to the next 15 minutes. A cap on the confirmation limits the dollars.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no">5</span>
+            <div>
+              <h3>Track the money</h3>
+              <p>Move the claim from drafted to paid, disputed, or short-paid. Scorecards show which docks hold you and which brokers pay the ask.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="work-example">
+          <p class="label">Worked example from the fictional sample book, not a customer result</p>
+          <p>5 h 30 m at Red Clay Foods, 2 h free, $50 an hour → 3 h 30 m billable → $175.00. A cap, when the rate confirmation has one, stops the claim at that dollar amount.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="pricing">
+      <div class="container">
+        <p class="price-flag">Example pricing — not an offer</p>
+        <h2>Example pricing — not an offer.</h2>
+        <p class="lede">Hypothetical packaging for a future product, banded by fleet size. Not a quote, invoice, or public offer. Do not send payment. There is no checkout. The demo itself stores data only in your browser.</p>
+        <div class="grid-3">
+          <article class="price-card">
+            <h3>Operator</h3>
+            <p>Up to 3 trucks</p>
+            <p class="price">$49 <span>/ month, example</span></p>
+            <ul>
+              <li>Live free-time board</li>
+              <li>Rate-confirmation capture</li>
+              <li>Claim packets and pipeline</li>
+            </ul>
+            <p>Example price — not an offer.</p>
+          </article>
+          <article class="price-card featured">
+            <p class="ribbon">Example mid-size desk</p>
+            <h3>Fleet</h3>
+            <p>Up to 15 trucks</p>
+            <p class="price">$149 <span>/ month, example</span></p>
+            <ul>
+              <li>Everything in Operator</li>
+              <li>Facility and broker scorecards</li>
+              <li>Follow-up reminders</li>
+            </ul>
+            <p>Example price — not an offer.</p>
+          </article>
+          <article class="price-card">
+            <h3>Desk</h3>
+            <p>Up to 50 trucks</p>
+            <p class="price">$399 <span>/ month, example</span></p>
+            <ul>
+              <li>Everything in Fleet</li>
+              <li>Example: dispatcher and back-office seats</li>
+              <li>Example: one shared claim book</li>
+            </ul>
+            <p>Example price — not an offer. Seats are packaging language only. This demo is a single book in the browser.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Does the demo email brokers?</summary>
+            <p>No. Drafts stay on the page until you approve them. Marking a draft “sent” only records that a person says they sent it from their own inbox. The demo has no mail server and no API.</p>
+          </details>
+          <details>
+            <summary>Where do arrival and check-out times come from?</summary>
+            <p>A full product would take them from driver check-ins and ELD geofences. In this demo you log them, and the sample book is already filled with fictional stops.</p>
+          </details>
+          <details>
+            <summary>How is the claim amount calculated?</summary>
+            <p>Hours past free time, rounded up to the next 15 minutes, times the hourly rate on the rate confirmation. If that confirmation has a cap, the claim stops at the cap. A lumper claim is the lesser of the receipt and the limit. Layover and TONU use the flat amount on the confirmation.</p>
+          </details>
+          <details>
+            <summary>What does a person have to approve?</summary>
+            <p>The detention-started notice and the claim email. Follow-up reminders are prompts for your desk, not automatic emails.</p>
+          </details>
+          <details>
+            <summary>Who is it for?</summary>
+            <p>Owner-operators, dispatchers, and the back-office person at small US trucking fleets, up to about 50 trucks. The sample carrier in the demo, Red Mesa Freight, is fictional.</p>
+          </details>
+          <details>
+            <summary>Is the price real?</summary>
+            <p>No. The prices on this page are hypothetical packaging, labeled example pricing, and they are not an offer to sell.</p>
+          </details>
+          <details>
+            <summary>What does the waitlist store?</summary>
+            <p>Your name, email, fleet size, and role, in localStorage in this browser only. There is no account and no server. You can delete the entries on this page, or clear site data for this file. See <a href="privacy.html">Privacy</a>.</p>
+          </details>
+          <details>
+            <summary>Is the sample data from a real fleet?</summary>
+            <p>No. Drivers, brokers, facilities, loads, and dollar amounts inside the demo are fictional and labeled sample data.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="waitlist" id="waitlist">
+      <div class="container">
+        <p class="eyebrow">Waitlist</p>
+        <h2>Ask for a walkthrough when this is a product.</h2>
+        <p>Tell us who you are. The entry stays in this browser. We do not send it anywhere. Read the <a href="privacy.html">privacy note</a>.</p>
+        <div class="form-card">
+          <div id="form-errors" aria-live="polite"></div>
+          <div id="waitlist-form-wrap">
+            <form id="waitlist-form" novalidate>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required>
+              <p class="field-error" id="name-error"></p>
+
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required>
+              <p class="field-error" id="email-error"></p>
+
+              <label for="fleet">Fleet size</label>
+              <select id="fleet" name="fleet" required>
+                <option value="">Choose a fleet size</option>
+                <option value="1">1 truck</option>
+                <option value="2-5">2–5 trucks</option>
+                <option value="6-15">6–15 trucks</option>
+                <option value="16-50">16–50 trucks</option>
+                <option value="51+">51 or more trucks</option>
+              </select>
+              <p class="field-error" id="fleet-error"></p>
+
+              <label for="role">Role</label>
+              <select id="role" name="role" required>
+                <option value="">Choose your role</option>
+                <option value="owner">Owner-operator</option>
+                <option value="dispatcher">Dispatcher</option>
+                <option value="back-office">Back office</option>
+                <option value="manager">Fleet manager</option>
+                <option value="other">Other</option>
+              </select>
+              <p class="field-error" id="role-error"></p>
+
+              <div class="form-actions">
+                <button class="btn btn-on-navy" type="submit">Save my place</button>
+              </div>
+            </form>
+          </div>
+          <div id="waitlist-done" hidden>
+            <h3 id="waitlist-confirm-title" tabindex="-1">You’re on the list.</h3>
+            <p id="waitlist-done-text"></p>
+            <button class="btn btn-ghost" id="waitlist-another" type="button">Add another</button>
+          </div>
+          <div id="waitlist-saved" hidden>
+            <h3>Already saved in this browser</h3>
+            <ul class="saved-list" id="waitlist-saved-list"></ul>
+            <button class="btn btn-ghost" id="waitlist-clear" type="button">Delete waitlist entries in this browser</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-on-dark" href="index.html">
+          <img src="assets/logo.svg" width="32" height="32" alt="">
+          <span>DockClock</span>
+        </a>
+        <p>Detention and accessorial recovery for small US trucking fleets. These files are a demo.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <a href="app/index.html">Open the demo</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#pricing">Example pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-end">© 2026 DockClock demo. Example pricing is not an offer. Sample fleet data in the app is fictional.</p>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>
